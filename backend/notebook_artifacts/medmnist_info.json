@@ -1,0 +1,87 @@
+{
+  "pathmnist": {
+    "label": {
+      "0": "adipose",
+      "1": "background",
+      "2": "debris",
+      "3": "lymphocytes",
+      "4": "mucus",
+      "5": "smooth muscle",
+      "6": "normal colon mucosa",
+      "7": "cancer-associated stroma",
+      "8": "colorectal adenocarcinoma epithelium"
+    },
+    "n_channels": 3
+  },
+  "tissuemnist": {
+    "label": {
+      "0": "Collecting Duct, Connecting Tubule",
+      "1": "Distal Convoluted Tubule",
+      "2": "Glomerular endothelial cells",
+      "3": "Interstitial endothelial cells",
+      "4": "Leukocytes",
+      "5": "Podocytes",
+      "6": "Proximal Tubule Segments",
+      "7": "Thick Ascending Limb"
+    },
+    "n_channels": 1
+  },
+  "bloodmnist": {
+    "label": {
+      "0": "basophil",
+      "1": "eosinophil",
+      "2": "erythroblast",
+      "3": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+      "4": "lymphocyte",
+      "5": "monocyte",
+      "6": "neutrophil",
+      "7": "platelet"
+    },
+    "n_channels": 3
+  },
+  "breastmnist": {
+    "label": {
+      "0": "malignant",
+      "1": "normal, benign"
+    },
+    "n_channels": 1
+  },
+  "dermamnist": {
+    "label": {
+      "0": "actinic keratoses and intraepithelial carcinoma",
+      "1": "basal cell carcinoma",
+      "2": "benign keratosis-like lesions",
+      "3": "dermatofibroma",
+      "4": "melanoma",
+      "5": "melanocytic nevi",
+      "6": "vascular lesions"
+    },
+    "n_channels": 3
+  },
+  "octmnist": {
+    "label": {
+      "0": "choroidal neovascularization",
+      "1": "diabetic macular edema",
+      "2": "drusen",
+      "3": "normal"
+    },
+    "n_channels": 1
+  },
+  "pneumoniamnist": {
+    "label": {
+      "0": "normal",
+      "1": "pneumonia"
+    },
+    "n_channels": 1
+  },
+  "retinamnist": {
+    "label": {
+      "0": "0",
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4"
+    },
+    "n_channels": 3
+  }
+}

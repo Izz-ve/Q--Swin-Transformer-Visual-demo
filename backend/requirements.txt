@@ -1,0 +1,5 @@
+flask>=3.0
+torch>=2.1          # forward pre-hooks with_kwargs (used for the shifted-window mask) need >= 2.0
+numpy>=1.24
+pillow>=10.0
+pytest>=7.0

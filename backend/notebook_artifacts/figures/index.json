@@ -1,0 +1,72 @@
+[
+  {
+    "file": "f1_accuracy_bars.png",
+    "title": "accuracy bars",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f2_accuracy_vs_params.png",
+    "title": "accuracy vs params",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f3_parameter_budget.png",
+    "title": "parameter budget",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f4_training_curves_bloodmnist.png",
+    "title": "training curves",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f5_confusion_bloodmnist.png",
+    "title": "confusion matrices",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f6_roc_bloodmnist.png",
+    "title": "ROC curves",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f7_score_matrices_bloodmnist.png",
+    "title": "score heatmaps",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f8_attention_weights_bloodmnist.png",
+    "title": "attention weights",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f9_cnot_ablation_bloodmnist.png",
+    "title": "CNOT ablation",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f10_tau_and_bias_bloodmnist.png",
+    "title": "tau and bias",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f11_dataset_samples.png",
+    "title": "dataset samples",
+    "source": "CELL 20"
+  },
+  {
+    "file": "f12_attention_rollout_bloodmnist.png",
+    "title": "attention rollout",
+    "source": "CELL 20"
+  },
+  {
+    "file": "run_training_curves.png",
+    "title": "training curves (saved run)",
+    "source": "CELL 14"
+  },
+  {
+    "file": "run_confusion_matrix.png",
+    "title": "confusion matrix (saved run)",
+    "source": "CELL 16"
+  }
+]

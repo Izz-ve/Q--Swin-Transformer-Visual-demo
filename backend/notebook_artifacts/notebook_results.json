@@ -1,0 +1,459 @@
+{
+  "_about": "Values parsed from the saved outputs of original_notebook.ipynb. Anything not printed there is absent (shown as N/A in the app).",
+  "accuracy_table": {
+    "datasets": [
+      "BloodMNIST",
+      "BreastMNIST",
+      "DermaMNIST",
+      "OCTMNIST",
+      "PathMNIST",
+      "PneumoniaMNIST",
+      "RetinaMNIST",
+      "TissueMNIST"
+    ],
+    "values": {
+      "AttentionUNet": {
+        "BloodMNIST": 0.9275,
+        "BreastMNIST": 0.7137,
+        "DermaMNIST": 0.192,
+        "OCTMNIST": 0.8758,
+        "PathMNIST": 0.9881,
+        "PneumoniaMNIST": 0.9528,
+        "RetinaMNIST": 0.4833,
+        "TissueMNIST": 0.509
+      },
+      "QSwin-grid": {
+        "BloodMNIST": 0.861,
+        "BreastMNIST": 0.641,
+        "DermaMNIST": 0.2476,
+        "OCTMNIST": null,
+        "PathMNIST": null,
+        "PneumoniaMNIST": 0.9243,
+        "RetinaMNIST": 0.4646,
+        "TissueMNIST": null
+      },
+      "QSwin-ring": {
+        "BloodMNIST": 0.8553,
+        "BreastMNIST": 0.6752,
+        "DermaMNIST": 0.2136,
+        "OCTMNIST": null,
+        "PathMNIST": null,
+        "PneumoniaMNIST": 0.9146,
+        "RetinaMNIST": 0.4583,
+        "TissueMNIST": null
+      },
+      "SwinTransformer": {
+        "BloodMNIST": 0.9234,
+        "BreastMNIST": 0.6966,
+        "DermaMNIST": 0.3557,
+        "OCTMNIST": 0.7892,
+        "PathMNIST": 0.9268,
+        "PneumoniaMNIST": 0.9408,
+        "RetinaMNIST": 0.4688,
+        "TissueMNIST": 0.3867
+      },
+      "UNet": {
+        "BloodMNIST": 0.9672,
+        "BreastMNIST": 0.8291,
+        "DermaMNIST": 0.1651,
+        "OCTMNIST": 0.8883,
+        "PathMNIST": 0.8815,
+        "PneumoniaMNIST": 0.9493,
+        "RetinaMNIST": 0.4521,
+        "TissueMNIST": 0.5099
+      },
+      "ViT": {
+        "BloodMNIST": 0.9095,
+        "BreastMNIST": 0.594,
+        "DermaMNIST": 0.1627,
+        "OCTMNIST": 0.7159,
+        "PathMNIST": 0.9069,
+        "PneumoniaMNIST": 0.8924,
+        "RetinaMNIST": 0.4375,
+        "TissueMNIST": 0.4029
+      }
+    },
+    "source": "CELL 20 output: pivot of test_accuracy from every results.json"
+  },
+  "runs": {
+    "BloodMNIST/QSwin-ring": {
+      "model": "QSwin-ring",
+      "dataset": "BloodMNIST",
+      "test_accuracy": 0.8553,
+      "test_macro_precision": 0.8286,
+      "test_macro_recall": 0.8523,
+      "test_macro_f1": 0.8341,
+      "test_macro_auc_ovr": 0.9847,
+      "classification_report": [
+        {
+          "class": "basophil",
+          "precision": 0.64,
+          "recall": 0.82,
+          "f1": 0.72,
+          "support": 365
+        },
+        {
+          "class": "eosinophil",
+          "precision": 0.98,
+          "recall": 0.96,
+          "f1": 0.97,
+          "support": 935
+        },
+        {
+          "class": "erythroblast",
+          "precision": 0.9,
+          "recall": 0.88,
+          "f1": 0.89,
+          "support": 465
+        },
+        {
+          "class": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+          "precision": 0.8,
+          "recall": 0.55,
+          "f1": 0.65,
+          "support": 869
+        },
+        {
+          "class": "lymphocyte",
+          "precision": 0.78,
+          "recall": 0.85,
+          "f1": 0.81,
+          "support": 364
+        },
+        {
+          "class": "monocyte",
+          "precision": 0.62,
+          "recall": 0.83,
+          "f1": 0.71,
+          "support": 426
+        },
+        {
+          "class": "neutrophil",
+          "precision": 0.92,
+          "recall": 0.95,
+          "f1": 0.94,
+          "support": 999
+        },
+        {
+          "class": "platelet",
+          "precision": 0.99,
+          "recall": 0.99,
+          "f1": 0.99,
+          "support": 705
+        }
+      ],
+      "best_epoch": 29,
+      "epochs_run": 30,
+      "total_params": 1015652,
+      "best_val_loss": 0.403052,
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 1.6882,
+          "train_acc": 0.3164,
+          "val_loss": 1.3202,
+          "val_acc": 0.4503,
+          "lr": 9.97e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 2,
+          "train_loss": 1.2113,
+          "train_acc": 0.5402,
+          "val_loss": 1.1404,
+          "val_acc": 0.5246,
+          "lr": 9.89e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 3,
+          "train_loss": 1.0341,
+          "train_acc": 0.6095,
+          "val_loss": 1.0021,
+          "val_acc": 0.589,
+          "lr": 9.76e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.918,
+          "train_acc": 0.6663,
+          "val_loss": 0.7291,
+          "val_acc": 0.746,
+          "lr": 9.57e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 5,
+          "train_loss": 0.8412,
+          "train_acc": 0.6863,
+          "val_loss": 0.8023,
+          "val_acc": 0.6717,
+          "lr": 9.33e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 6,
+          "train_loss": 0.8227,
+          "train_acc": 0.6943,
+          "val_loss": 0.7758,
+          "val_acc": 0.7419,
+          "lr": 9.05e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 7,
+          "train_loss": 0.7974,
+          "train_acc": 0.7013,
+          "val_loss": 0.7818,
+          "val_acc": 0.6967,
+          "lr": 8.72e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 8,
+          "train_loss": 0.7506,
+          "train_acc": 0.7177,
+          "val_loss": 0.6858,
+          "val_acc": 0.7435,
+          "lr": 8.35e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 9,
+          "train_loss": 0.7472,
+          "train_acc": 0.7195,
+          "val_loss": 0.6682,
+          "val_acc": 0.7368,
+          "lr": 7.94e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 10,
+          "train_loss": 0.7151,
+          "train_acc": 0.734,
+          "val_loss": 0.6197,
+          "val_acc": 0.7435,
+          "lr": 7.5e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 11,
+          "train_loss": 0.6878,
+          "train_acc": 0.7515,
+          "val_loss": 0.6615,
+          "val_acc": 0.7393,
+          "lr": 7.03e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 12,
+          "train_loss": 0.6794,
+          "train_acc": 0.75,
+          "val_loss": 0.6089,
+          "val_acc": 0.7586,
+          "lr": 6.55e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 13,
+          "train_loss": 0.6384,
+          "train_acc": 0.7634,
+          "val_loss": 0.6984,
+          "val_acc": 0.7185,
+          "lr": 6.04e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 14,
+          "train_loss": 0.6367,
+          "train_acc": 0.7716,
+          "val_loss": 0.5561,
+          "val_acc": 0.782,
+          "lr": 5.52e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 15,
+          "train_loss": 0.5918,
+          "train_acc": 0.7829,
+          "val_loss": 0.5353,
+          "val_acc": 0.8179,
+          "lr": 5e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 16,
+          "train_loss": 0.5857,
+          "train_acc": 0.7877,
+          "val_loss": 0.5149,
+          "val_acc": 0.8338,
+          "lr": 4.48e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 17,
+          "train_loss": 0.5709,
+          "train_acc": 0.7985,
+          "val_loss": 0.4837,
+          "val_acc": 0.8003,
+          "lr": 3.96e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 18,
+          "train_loss": 0.5361,
+          "train_acc": 0.8038,
+          "val_loss": 0.4817,
+          "val_acc": 0.8254,
+          "lr": 3.45e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 19,
+          "train_loss": 0.5178,
+          "train_acc": 0.8167,
+          "val_loss": 0.4473,
+          "val_acc": 0.8312,
+          "lr": 2.97e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.5097,
+          "train_acc": 0.8181,
+          "val_loss": 0.4793,
+          "val_acc": 0.8229,
+          "lr": 2.5e-05,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 21,
+          "train_loss": 0.4937,
+          "train_acc": 0.8241,
+          "val_loss": 0.4421,
+          "val_acc": 0.848,
+          "lr": 2.06e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 22,
+          "train_loss": 0.4857,
+          "train_acc": 0.8285,
+          "val_loss": 0.4417,
+          "val_acc": 0.8396,
+          "lr": 1.65e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 23,
+          "train_loss": 0.4725,
+          "train_acc": 0.833,
+          "val_loss": 0.4321,
+          "val_acc": 0.8363,
+          "lr": 1.28e-05,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 24,
+          "train_loss": 0.4653,
+          "train_acc": 0.8369,
+          "val_loss": 0.4349,
+          "val_acc": 0.8454,
+          "lr": 9.55e-06,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 25,
+          "train_loss": 0.4675,
+          "train_acc": 0.8391,
+          "val_loss": 0.4164,
+          "val_acc": 0.8563,
+          "lr": 6.7e-06,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 26,
+          "train_loss": 0.4563,
+          "train_acc": 0.8449,
+          "val_loss": 0.4086,
+          "val_acc": 0.853,
+          "lr": 4.32e-06,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 27,
+          "train_loss": 0.4433,
+          "train_acc": 0.8453,
+          "val_loss": 0.4089,
+          "val_acc": 0.8546,
+          "lr": 2.45e-06,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 28,
+          "train_loss": 0.439,
+          "train_acc": 0.8456,
+          "val_loss": 0.4093,
+          "val_acc": 0.8605,
+          "lr": 1.09e-06,
+          "checkpoint_saved": false
+        },
+        {
+          "epoch": 29,
+          "train_loss": 0.438,
+          "train_acc": 0.8508,
+          "val_loss": 0.4031,
+          "val_acc": 0.8546,
+          "lr": 2.74e-07,
+          "checkpoint_saved": true
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.4354,
+          "train_acc": 0.8463,
+          "val_loss": 0.4031,
+          "val_acc": 0.8563,
+          "lr": 0.0,
+          "checkpoint_saved": false
+        }
+      ],
+      "source": "CELL 13/16/17 outputs (the run saved in the notebook)"
+    },
+    "BloodMNIST/SwinTransformer": {
+      "model": "SwinTransformer",
+      "dataset": "BloodMNIST",
+      "total_params": 1194986,
+      "source": "CELL 11 output (parameter count)"
+    }
+  },
+  "labels": {
+    "BloodMNIST": {
+      "0": "basophil",
+      "1": "eosinophil",
+      "2": "erythroblast",
+      "3": "immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",
+      "4": "lymphocyte",
+      "5": "monocyte",
+      "6": "neutrophil",
+      "7": "platelet"
+    }
+  },
+  "qswin_printout": {
+    "attn_logit_params_per_block": 639,
+    "classical_qk_params_per_block": 18432,
+    "text": "============================================================\nMODEL : QSwin-ring   (entanglement-based window attention)\n============================================================\nEncoding            : angle encoding  RZ(phi) RY(theta)|0>\nQubits per window   : 9  (512 amplitudes)\nTopology            : ring  (9 CNOTs/layer)\nAnsatz depth L      : 2\nAttention logits    : C_ij = <ZiZj> - <Zi><Zj>\n------------------------------------------------------------\nAttn-logit params   : 639  (classical Q,K would be 18,432)\nTotal parameters    : 1,015,652\nTrainable parameters: 1,015,652\nOptimizer           : AdamW  lr=0.0001  wd=0.05\nModel directory     : /content/drive/MyDrive/QCNN_Thesis/BloodMNIST/QSwin-ring_Classifier\n  Tracker: row groups already present -> QSwin-grid, QSwin-ring",
+    "source": "CELL 12Q output"
+  },
+  "training_config": {
+    "loss": "nn.CrossEntropyLoss(weight=CLASS_WEIGHTS)  (balanced class weights, CELL 8/12)",
+    "optimizer": "AdamW  lr=1e-4  weight_decay=0.05",
+    "scheduler": "CosineAnnealingLR  T_max=NUM_EPOCHS=30",
+    "batch_size": "128",
+    "early_stopping_patience": "7",
+    "grad_clip": "clip_grad_norm_(max_norm=1.0)",
+    "augmentation": "random horizontal + vertical flips (train only)",
+    "checkpoint": "best validation loss -> {dataset}_{model}_best.pth",
+    "source": "notebook source CELL 8/9/12/12Q/13"
+  }
+}

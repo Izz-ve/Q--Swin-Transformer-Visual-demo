@@ -1,0 +1,40 @@
+# Fly.io deployment for QuGEN: one always-on machine with 1 GB of RAM.
+# First time:  fly apps create <your-app-name>   then put that name below and run
+#              fly deploy --ha=false
+# The app is then live at https://<your-app-name>.fly.dev
+
+app = "qugen-demo"            # change to the name you created (must be unique on Fly.io)
+primary_region = "bom"        # Mumbai; pick the region closest to your visitors (fly platform regions)
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "7860"
+
+[http_service]
+  internal_port = 7860
+  force_https = true
+  # always on: never stop the machine when idle, so the link works instantly
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "requests"
+    soft_limit = 40
+    hard_limit = 60
+
+[[http_service.checks]]
+  grace_period = "60s"
+  interval = "30s"
+  method = "GET"
+  path = "/api/config"
+  timeout = "10s"
+
+# Exactly one machine: runs, step-mode pauses and attention data live in its memory.
+# (deploy with --ha=false so Fly.io doesn't add a second one)
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1
